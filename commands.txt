@@ -1,0 +1,14 @@
+IF YOU WANT SPEED AND DON'T WANT TIMESTAMPS
+python transcribe_concurrent.py \
+  --video "/Users/baazjhaj/Documents/Machine Learning/transcriber/mp3audio.mp3" \
+  --out "/Users/baazjhaj/Documents/Machine Learning/transcriber/transcripts" \
+  --model gpt-4o-transcribe \
+  --chunk-sec 60 --concurrency 6
+
+IF YOU WANT TO GENERATE WITH TIMESTAMPS
+python transcribe_concurrent.py \
+  --video "/Users/baazjhaj/Documents/Machine Learning/transcriber/mp3audio.mp3" \
+  --out "/Users/baazjhaj/Documents/Machine Learning/transcriber/transcripts" \
+  --model whisper-1 \
+  --chunk-sec 60 --concurrency 6
+

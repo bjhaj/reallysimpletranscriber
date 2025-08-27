@@ -1,0 +1,5 @@
+# Core OpenAI SDK (async client)
+openai>=1.40.0
+
+# Progress bars
+tqdm>=4.66.0

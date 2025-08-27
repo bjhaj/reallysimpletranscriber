@@ -1,0 +1,603 @@
+Begin to think through and study on what agentic AI means,
+and then again, partner with your practice management
+systems vendor, as well as your clearing houses.
+They are beginning to develop those things.
+And if you're not looking at it,
+you will soon not be as efficient
+as your competitor down the road.
+Welcome to the Ophthalmology Experience,
+where we discuss everything about ophthalmology,
+but focus a little more on the business side.
+I'm your host, Guido Paquette.
+The Ophthalmology Experience is produced
+and powered by Boost Patients.
+Today, we're joined by Kim Wiley,
+a seasoned healthcare IT professional
+with over 24 years of service to large medical groups.
+hospital systems, and healthcare organizations.
+Throughout her career, Kim has held various leadership roles
+including director of IT at Texas Healthcare
+and founder and managing partner of Ionet Health Resources.
+Currently, she serves as a vice president of IT at Hanger,
+where she's responsible for overseeing and supporting
+the current and future state of Hanger's reporting,
+analytics, data integrations, and data governance needs.
+Kim, thank you for joining us.
+I'm excited to have you here.
+Thank you, Guido.
+So we've, Kim, we've come a long way
+since I first met you back in the day.
+You saved my butt a couple of times.
+I didn't put that in my intro,
+but you definitely saved my butt a couple of times.
+You know, I met you when you were with Ionet
+and you guys were supporting next gen clients
+and that was some interesting times.
+I think the first time we actually started
+was when we were going from paper to, you know.
+are. And they said, who do you I said, who do we get to help us? And they said, don't call this
+company. And then, Kim, you come in and you're like, hey, Guido. And that's the first time we
+met. And as I just can't believe how many things have changed since that time. It's just been
+I guess, when was that? We'll date ourself. That was like 2008.
+It was.
+That's when we went from paper.
+Yeah, that's that's when we moved from Fort Worth down to Houston. And that's when
+NextGen sent you to us. And off we went off the paper. We went and went through a lot of journeys
+together through, you know, meaningful use to through all the upgrades and digitizing everything
+and connecting all of the instruments to NextGen. It was a great time. I look back on that and I
+was like, oh, man, we've done a lot together. Yeah. Now you're now you're a big wig doing.
+doing all these big projects and AI initiatives. And it's going to be an interesting conversation
+too because you've been connected to the ophthalmology world through your consulting
+and through other efforts, but you'll be the first person I've talked to that we're
+not talking having an ophthalmology-specific conversation. But I think the perspective
+is valuable because a lot of people that I talk to and a lot of meetings that I'm able
+to attend, everyone's saying, what are you doing with AI? What are you doing with
+AI? What are you doing with AI? And I feel like obviously the cat's out of the bag
+and now we just need to figure out what to do and how to do it the right way. And so
+someone like yourself who has some experience with doing these things, it'd be great
+to hear that perspective so that a little guy like us, we don't step in it too bad.
+We're going to step in it, but not too bad. And if so, we'll just call you like, Kim,
+save my bacon again.
+not little guys. You're a pretty big footprint in ophthalmology and so
+congratulations on the success of your business and in the business decisions
+that you've made all along the way that you know brings you to where you are. So
+you're no small potatoes yourself and I've truly not not left the world of
+ophthalmology. We had many ophthalmology clients and you know you're
+still very dear to my heart because I'm a patient as well. I understand that
+patient journey so I will share with you that I started you know my AI journey in
+classical AI prior to Gen AI but really it was Gen AI when they first came out
+with chat GPT that took the world by storm and it was at that point that I
+just went headlong into studying and listening and attending whatever I could
+to get my head wrapped around
+this. And interestingly, nobody at Hanger fully understood what it was. And so I was tasked with,
+you know, going to find out what it is and how can we react as a company and not be too premature,
+but not leave anything on the table that we can easily implement. And so, you know, I went to
+the Reuters Momentum, which was all about AI, Reuters Next, a bunch of conferences and began
+to, you know, look, listen to a ton of podcasts. And the principles and the rules that I've learned
+there really is not just, you know, applicable to Hanger, it's applicable to any healthcare
+organization out there. And so what I would recommend is, one, be ready for change at a
+very fast pace. This industry is moving faster than
+in any other development that I've ever seen in tech
+through my entire career.
+Which can be a good thing or a bad thing, right?
+It's like, it'd be good.
+It could.
+Go too fast, make mistakes.
+Yeah.
+You know, don't keep up.
+Yep, yep.
+And so for us at Hanger,
+I'll share a little bit about our story and our experience.
+And then, you know,
+we can talk about how our learnings
+can be applied anywhere.
+So what we did is we gathered
+our functional leaders together.
+We have multiple business units
+and we got the business functions together as well.
+HR, supply chain, compliance, legal,
+all of those folks together.
+And we began a journey of educating what Gen AI is
+and is not.
+And the thing that we learned the most is,
+first of all, put a policy out there to your employees
+to give them guardrails and give them guidelines in terms.
+in terms of what is appropriate use of AI.
+For us, we moved quickly to CoPilot,
+Microsoft CoPilot,
+and gave our employees access to Microsoft's CoPilot,
+which is a version of ChatGPT, but Microsoft branded.
+And then we shut off all access to other Gen AI tools
+until we had a better understanding of the tools
+and the potential and pitfalls.
+So that's one of the first things we did,
+and then we began to educate our leaders.
+I think it's an imperative that your leaders get educated
+on the realities of Gen AI,
+what's coming, what's real, and what's not,
+and put in guardrails.
+And then the next thing we do-
+Let me ask you a question about that
+before you go to the next step,
+because I think that, to me,
+that's one of the biggest challenges is-
+Like I said, the cat's out of the bag in most cases.
+So you as a business, I guess you're saying is you have to kind of try to wrangle that
+in so you understand where the business wants to go with AI initiatives before letting them
+just go all over the place.
+Because when I referenced the meeting when they asked, how are you using AI, chat GPT,
+but who knows how they set it up?
+Who knows the data that's going out there?
+So I think that's probably, to me, one of the biggest struggles for people.
+I know you said we're not compared to Hanger, we're not big.
+I know we're big in ophthalmology, but even us and other practices smaller than us, that's
+the biggest thing because people are already using it.
+They're using these tools.
+So now we have to pull back and say, well, hang on a second.
+This is the right way to do it.
+And then how do you, the leaders in the organization have to be as, are probably not as well versed
+versus you, but we're all versed enough to be able to make the right decisions.
+So I know you're going to talk about next steps, but I felt like I had to stop you because
+for me, I'm trying to understand even personally how to overcome that challenge because it's
+so far already out there and it's moving so fast, we're going to have to reel it back
+in.
+It is.
+It is, and that's why early on we put in the guardrails that we did, but we also recognized
+early on that people are going to do whatever they're going to do in their personal devices,
+right?
+But when you think about how people use before the search engine, Google, right?
+Or even just the internet, right?
+It is a tool that all your employees have at their disposal at work or at home, and
+the best you can do is give them guidelines, but you can't stop.
+You can't stop what your employees from going out there and learning.
+whatever they want to learn with Gen AI or, you know,
+any other tools that are available on the internet.
+The way we try to, you know, to guide our employees is that,
+you know, we put in the guardrails so that they can't go
+to certain internet or chat GPT websites.
+But that's not to say that we won't assume that on their own
+devices at home, they're going to go out, right?
+So we invite feedback and we invite people to come and tell
+us what are you seeing, right?
+And so the leaders, what we've done is we've told our leaders,
+hey, go out and tell your employees, we're thinking about
+this, bring ideas, bring ideas to us.
+And then we put it in a matrix, right?
+And in the meantime, explain to them why we, on our work
+devices, are not going to allow anything other than Copilot
+for a while.
+There's a small, small subset of us that are allowed to go
+to chat GPT and other.
+you know, other tools so that we can report back and we can iterate our understanding.
+So that's how we've approached it. It's not for everybody, but I don't think you can stop
+people from exploring on their own. You know, it's too prevalent out there in the wild.
+Yeah, I agree. I wish we could. That would be the goose or the golden egg if we could
+figure out how to get people to do what we want them to do. But so, OK, so sorry, I kind
+of took you off the ramp there. So that's where you were. And then so what were the
+next steps when you said, OK, we put some guardrails in place. You know, where are we
+going from here? Sure. So what we did next was the same. You know, the group that I told
+the group of leaders, they are the AI committee. Right. And they represent all the different
+functions of the company. And we asked them to go get ideas from their employees and
+bring back.
+And then what we did was we put it in a matrix, right?
+And we thought about the art of possibility,
+like the feasibility, the time to market, and the impact.
+Those were the three major items.
+Feasibility, and cost too, four.
+Feasibility, time to market, and the impact, right?
+So were these ideas, were they,
+here are some operational challenges.
+It'd be really cool if AI could help with this?
+Yes, across the board.
+Across the board, and then we brought it back.
+For us, our clinic operation,
+we provide orthotic and prosthetic services to patients
+over 900 clinics throughout the US.
+For us, that was our biggest bang for the buck for AI.
+After we looked at the matrix and said,
+okay, if we were going to invest,
+where would we have?
+the biggest bang for the buck, and we landed with ambient listening and an application
+that listens to the patient's visit with our clinician, transcribes it word for word, and
+then we leveraged NAI against it to generate a clinical note on behalf, a first draft,
+and I emphasize first draft of the clinical note for our clinicians because in our world,
+in order for us to get paid, the clinical note has everything to do with whether or
+not you can establish medical necessity and get paid.
+And so for us, that was an easy choice for our first foray.
+It's not easy, and we could have gone out and gotten a vendor-supplied system that does
+that for us, but what we found is that the content was not specific to OCR.
+O&P and the data and the trainings of the vendor supply models did not fit our practice.
+So, you know, we partnered with a Microsoft vendor to help us develop that and it's paying
+dividends.
+So now we're looking at other opportunities.
+Interesting.
+So did you have so when you brought that matrix of operational challenges and you said, OK,
+here's where we think we'll get the biggest bang, were there any fears associated with
+touching patient data from providers or staff, clinical staff, and how did you address those
+concerns?
+Absolutely.
+The most important questions is privacy and security.
+In fact, you know, the committee also included our CEO.
+I will credit our senior leadership in that they they boldly went there.
+and gave us, empowered us, and funded the initial,
+I would say, the prototype.
+We were given the ability to go and do the prototype
+to prove out our assumptions in the first place.
+And so we ran with that, gave them the prototype,
+but the very top requirements was security and privacy.
+And if we were going to do it,
+we had to be able to scale it to 1800 clinicians
+throughout the U.S., right?
+And so in order for us to get comfortable
+around privacy and security,
+we architected our application in the Azure cloud,
+in our own tenant in the Azure cloud,
+and we put the AI model within our cloud,
+and we built walls around it
+so that it could not go back and inform the larger model,
+and we pointed it directly to our.
+own data, in our own database, in our own walls.
+And so it's completely walled off,
+and that's how we got comfortable
+around data privacy and security.
+Quick break, brought to you by Boost Patients.
+If you're listening to this podcast,
+you're probably a physician, a practice manager,
+maybe even a marketing manager of ophthalmology practice.
+And you're always looking to grow your practice.
+You wanna bring in new patients,
+and so you tend to think we need to spend more money
+on marketing, do more SEO, website, digital ads, et cetera.
+But we're not so sure.
+We've mystery shopped dozens and dozens
+and dozens of practices,
+and we think there's a major challenge
+that you have in terms of actually following up
+with the leads you have.
+We don't actually believe that you need
+to spend more money driving new patient leads.
+We think you need to assess and evaluate
+how you're actually following up
+with the leads you're getting,
+and maximizing the marketing spend that you're spending.
+So if you wanna evaluate how your practice is doing this.
+discuss how you could follow up with your new patient leads more effectively to increase
+consults and drive up surgery volume, head over to BoostPatients.com and book a quick
+chat with me and we would love to help you.
+Thanks and back to the show.
+Dr. Justin Marchegiani Okay and what do you think made the decision
+for you guys to instead of waiting for the EHR vendor to develop this or to go to a third
+party to develop this, to really kind of go at it on your own?
+Like what were the pros and cons of developing something like this in-house versus letting
+the vendor do it?
+Dr. Marchegiani Great question.
+So I would say this, being the behemoth that we are in the O&P space, we're not that big
+in the larger healthcare community, but being the behemoth that we are in the O&P space,
+we do have the internal tech talent and maturity.
+to evaluate those kinds of things and make the choice to actually do it ourselves with
+an incredibly competent and seasoned third-party consulting firm that consulted. They were there
+with Microsoft the entire time that Microsoft was investing in open AI. And so for us, that was an
+easier choice. We did evaluate several vendor-supplied systems, and the reasons why we
+went to do our own is because the vendor-supplied systems were not O&P-specific. We had to develop
+all of our own O&P content in our EHR because it just does not exist at scale in the larger market.
+And so for us AI people, O&P is orthotics and prosthetics.
+Yes, orthotics and prosthetics.
+Okay, thanks. I just wanted to make sure we got our own language.
+So yes, orthotic and prosthetic services. And so for
+us too is that we had to be able to operate it and afford it at scale. We have 1,800 clinicians
+throughout the U.S. The last time I checked on market rates for the licensing of an ambient
+product like this, it's anywhere between $100 to $500 per month per clinician. So you can do the
+math and figure out how much it would cost us to afford something like that. And so for those
+two reasons, we did a prototype to see if it was even feasible for us to do it, and we found that
+we could. And so we proved it out, had a small group of clinician users and got their buy-in,
+and through their testimony and feedback, we were able to convince senior leadership to fund
+the whole thing. And so by the end of this month, we will have
+and rolled it out to all 1,800 clinicians.
+Wow, that's awesome.
+Yeah, congrats on that.
+I think that's testament to you and the team
+and everything that you've mentioned.
+So let me bring it back to the reality of our world.
+Like we're not gonna be able to do that.
+First of all, right, that's not who we are
+and that's probably not what we're gonna do with,
+or most ophthalmology practices are smaller than us,
+they're not gonna do that.
+So do you think that should,
+how long should a practice wait?
+Like what are the risks of waiting for somebody else
+to figure it out versus maybe going with one of the companies
+that have developed something that you can kind of plug on
+to your EHR, you know, what would you,
+if somebody were to ask you that question,
+what would be your advice?
+Well, I think the good news is that what we've done here
+at Hanger is now old news, right?
+Every, I would say.
+Every EHR vendor, if they've not accomplished it already,
+they're scrambling to accomplish it.
+That's how fast it's moved, right?
+So I would recommend that small or ophthalmology practices,
+one, partner with your vendor and look at their roadmap.
+They are probably going to tell you
+that they either have a product or it's on their roadmap
+and they're working like heck to get it out to market.
+It's old news, right?
+The other thing is, one, consider Ambient
+as a product that is table stakes today for EHR companies.
+If they're not going there,
+they're going to be outrun by others.
+So consider it that, right?
+That would be my advice.
+If you endeavor to get a vendor supplied system though,
+again, place privacy and security at the top of your...
+your list, and if you don't have the internal expertise, there are firms out there who can
+look at architecture for you and give you feedback on whether or not the way they architected
+it is secure and private.
+Most of your EHR vendors are going to know that already and probably will build it into
+the system because they already provide a HIPAA compliant solution, so they already
+know how to transition that into something new like, you know, ambient.
+So I would definitely partner with your vendor-supplied system, and if your vendor, if that's not
+on your roadmap, on their roadmap, that should be a red flag for you.
+Right?
+Yeah.
+For sure.
+Yeah.
+The other thing that I would recommend you also begin to think about, though, is where
+else can...
+where else can Gen AI help you in your back office programs?
+So your back office functions are, you know,
+claims, authorizations, and things like that.
+Get to know what a Gentic AI means, right?
+A Gentic AI is like a digital employee
+that you don't code and program to say,
+take this step and then do this step and then do this step.
+You're generally telling the agent, like an employee,
+here's your goal, here's what you should do.
+And for an employee, you might say, this is our SOP,
+this is our processes on how you accomplish things, right?
+For an agentic AI, you can point it to your data,
+like your practice management system and say,
+okay, I want you to do this or I want you to do that.
+Like go out and check on a claim
+or I want you to check on a...
+a patient through a patient engagement platform
+and those types of things.
+Begin to think through and study on what agentic AI means
+and then again, partner with your practice management
+systems vendor as well as your clearing houses.
+They are beginning to develop those things
+and if you're not looking at it,
+you will soon not be as efficient
+as your competitor down the road.
+Yeah, I agree 100%.
+I think that's probably highlights
+one of the biggest challenges too
+is there are so many options out there to pick from.
+Like where do you, what do you pick
+and where do you go through?
+You know, we've, I think we talked to peers,
+we talked to different vendors and we'll get,
+you know, we'll get opinions but how do you,
+how do you know which one is the winning ticket?
+And I think you just got to try,
+do your best to try to do due diligence
+and figure out, you know, what.
+would be best move for their practice at that time.
+And that's kind of what we're doing too.
+We're looking at different AI initiatives
+for things that, and I always, I get this question too
+a lot is, well, if you do this too much,
+isn't that gonna start replacing people
+and people are gonna lose jobs?
+And I say, not in my experience.
+And maybe you can, let me give you an example
+and then I'll ask you, you know, in your experience.
+But like, we're using some tools that will do things
+at times of the day where people are not working, right?
+Like let's say people are putting in requests
+for a certain service and it's 4 a.m.
+Well, we don't have staff waiting
+to answer those questions.
+So we do have, we're working with a company
+who has an AI tool that's responding and scheduling them.
+And so it's really a way to augment
+and make your staff better rather than replace people
+from my perspective, from what I've seen so far.
+I don't think, you know, what you mentioned, you know
+I think it's a long way from making.
+the types of decisions that are going to replace people, it should just make people more efficient
+and maybe move kind of what they do. So what has been, since you guys have done this project,
+have you hired less clinical staff or fired people or what's, how do you answer that from
+your perspective? You know, specific to Hanger, we have more patient need than we have capacity for.
+So for us, you know, the application that we developed, its name is CARA.
+And so for us, CARA is a force multiplier because it frees our clinicians' time from
+the administrative stuff and the clinical note writing, and it frees them up to provide more
+access to our patients and serve more patients. And we, you know, we've not seen,
+and we're not seeing the potential.
+to let go of folks.
+We're looking for, you know, everything that we're looking at,
+it is to create more capacity for our employees
+or give them a better experience, work experience,
+or helping them elevate their own job performance
+to higher levels of job performance rather than the day-to-day repetitive stuff.
+So it's more of capacity creation
+and elevating, you know, the type of work that you do.
+Agreed.
+And kind of stepping back to the people part of it,
+what I've seen, and I don't know if you have experienced the same thing,
+but a lot of people want to use these tools,
+but they don't really understand how to use them appropriately,
+how to use them most effectively.
+Like, for example, we're doing Lawson, my buddy Lawson,
+from Arrival Health,
+of RPAs and different things for his clients. We're going to go do a class of this next
+ASOA for people. Just come use chat GPT in the most efficient way because it is really
+that basic. I think in a lot of many cases people just don't know what they don't
+know because it's so fast and so furious and there's been no guidebook of how to
+do these things. Seriously, it's like it's just it just all gets thrown in our lap.
+So how do you like in your case you develop this tool? How do you how do you go about
+the people part the training part and making sure that all these investments that you're
+making that people understand how to use them the right way? Like did you have a formal
+rollout and a formal training and is there continuous training? What has it been from
+your experience? Great questions and I think it highlights that the importance of a proper
+rollout proper training.
+and proper change management, right?
+We in, you know, at Hanger, we partnered,
+the IT partner, the IT team partnered very, very closely
+with our business partners, and really,
+they're the ones that had a very deliberate
+and a well-defined rollout process along with training.
+So, you know, we developed training materials,
+but what we also did that was very helpful
+is that we created a Teams channel
+so that when you first, when you have availability to CARA,
+you are automatically added to that Teams channel,
+and those who have gone before the new ones
+will jump in and answer questions
+and help the others coming along,
+and that channel is also a place for us
+to continuously see feedback, right?
+And that's where our feedback loop.
+is to continue to improve the product.
+But to your point, when you roll out something
+to clinicians, you really have to have adequate training,
+a rollout process, and a feedback loop,
+and support to go along with it.
+Yeah, change management is,
+and I think that same perspective and approach
+applies to anything new that you're bringing in.
+Like we talked about going from paper
+to EMR, that was probably the biggest lesson
+in change management where I failed in my career.
+No, I didn't.
+But you know, yeah, but you learn, right?
+It's like, you know, it's, you know,
+you just take a physician's paper chart
+and you stick it in a computer and you're just like,
+there you go, and then you expect them to go,
+thank you so much, and that was definitely the opposite.
+And even switching, and so, I like playing, I guess,
+switching from one EMR to, or one EHR to another one.
+learned a lot of things and picked a vendor that was going to help with that change and
+understood this time, like, OK, change management is about making sure that we put all these
+pieces in place, that there's people that are bought in, there's people that are continuing
+learning. And I think just the I know this is not a change management talk, but I think
+it really applies to bringing in AI tools in your practice, because if you don't have
+an understanding of how to do it in a way that's going to be most effective, you're
+going to probably fall on your face and maybe put and maybe put data out there where it
+shouldn't be and use tools that aren't really helping the business. So so maybe before maybe
+we should say before you go down the road of doing this analysis, look back at your
+let's start at the beginning. Look at who you are as an organization. Look at your change
+management process. Look at your goals of what you're trying to achieve. Understand
+those things, then figure out what are the next steps. Absolutely. I agree with all of
+those.
+And I would also add that you have to have your business leaders support and championship as well.
+And so we learned, you know, later on in the rollout that we had to have more engagement from regional leadership to help,
+you know, communicate the benefits of, you know, the tool itself, because, you know, people are human.
+When they see something new like that, sometimes they don't understand the benefit until they actually touch it,
+feel it and use it for a number of times, just like EHR used to be. Right.
+But it helps when you're your leaders,
+regional leaders who have gone before shares with the current leader and they help communicate and help champion the change.
+Yep. Agree, 100 percent. So are you guys other than Kara, which sounds like it's going to be live in all your clinics pretty soon.
+Any other cool stuff that you're working on that?
+that you're at liberty to share,
+or is this like secret information?
+Well, no, it's not secret.
+We're looking across the org
+for other automation opportunities.
+And one of the things we're looking at
+is vendor supplied back office AI solutions.
+And it's a newer thing for us,
+but we are investigating how they're able to automate
+some of the back office functions.
+So more to come on that,
+but we're on a learning journey there.
+So, you know, I think the recognition
+that you're on a learning journey
+and you've got to balance the appetite for,
+you know, investing versus actually investing
+in something that will bear fruit.
+So again, you know, it's new to us
+like it is to everybody else.
+We just happen to, you know, put care out there
+and it happened.
+to be a success for us.
+And so we're looking to repeat that
+with some of the more back office functions.
+Right, okay.
+And I know you get the opportunity at times
+to go to conferences.
+You mentioned a lot of things that you get the chance
+to talk to experts in the industry.
+And so is there anything out there that you've heard of
+or seen that excites you about the future
+of where AI might go in healthcare?
+Yeah, you know, in preparation for this,
+and I won't pretend that I know all about ophthalmology,
+but in preparation for this,
+I went to look at computer vision.
+And computer vision is a form of agentic AI
+where it looks at images and actually makes
+some sort of interpretation or sense of it.
+For ophthalmology, specifically for ophthalmology,
+I think there's very exciting.
+area in computer vision where it could look at, you know, retinal images and help physicians get
+quicker and more accurately diagnosing like diabetic retinopathy, glaucoma, macular degeneration.
+So I think that's a very exciting area coming up. They're already doing computer vision with,
+you know, MRI images and they're already seeing results where they're just as good or even better
+than a human in interpreting those images. And I think that's going to be a big thing in ophthalmology
+as well. Yeah. Okay. And have you, as you were saying that, and I was thinking about,
+have you heard of the Metaglasses? Yes. Yes. Yeah. So we have some, so you need to come and get some.
+Okay. All right. Because they're really cool. I know you like cool stuff.
+So I thought one of the applications to, you know,
+they're going to soon in the future come out with a translation piece, like real-time translation.
+I mean, that could be huge for just medicine in general. Like if your physician can put on
+some glasses and it starts doing interpretations and learning how to have a better conversation
+with a patient and translate real-time, that could be huge. Well, interesting you say that,
+Kara, our product translates real-time now between our clinician and the patient.
+So the patient can be speaking Spanish, our clinician can be speaking English, right?
+And it will transcribe both conversations to English or both can be talking in Spanish
+and it will transcribe to English and put the note out in English. So that technology is already in
+place in Ambient and I would suspect that your EHR vendor is already putting that into place.
+I will say that.
+I've not studied up enough on the metaglasses, but I owe you a checkup visit, so I'll have
+to check it out.
+Yeah, for sure.
+Has Kara said anything that didn't translate quite right, and it's like a bad word to the
+other person, and they're like, hey, what the heck?
+Not that you've heard of.
+Nothing I've heard of, but I'm sure.
+That brings up a very good point, though, Guido, and I don't think we've mentioned it,
+is that we've not progressed enough in Gen AI to believe that it doesn't need a human
+in the loop.
+There should always, always, always be a human in the loop, so when Kara generates that note,
+I always say it's a first draft.
+It is the clinician's responsibility to read and make sure it's accurate, because hallucination
+is still a thing.
+will make up stuff and he'll convince you that it's right and he'll say it in so eloquently
+that you think it's right, but it just totally made it up.
+So you've got to have intentional human-in-the-loop review before you submit it.
+Yeah, I agree.
+My wife uses AI ambient listening in her practices and I hear her sometimes yelling at it.
+I didn't say that.
+I yelled at chat 2BT before, I literally yelled at it.
+Yeah.
+Well, Kim, I appreciate you coming on and like I've always told you, I appreciate the
+friendship and I know you're doing some really cool things, so I'm glad that you come on
+and just share a little bit about what you guys are doing.
+So thanks.
+Thanks again and hopefully we can see you soon, get your eye exam, get you some metaglasses
+and you can build some cool tools for us to play with.
+Thank you.
+Thanks for having me.
+I enjoyed the chat.
+I also want to take the opportunity to thank our listeners for joining us today.
+If you want to keep up with the podcast and interesting conversations with our guests,
+don't forget to subscribe and please share us with your friends on social media.
+Another shout out to Boost Patients for producing the podcast.
+Boost helps ophthalmology practices get more new patients without spending a dime on marketing.
+You can learn more about them at BoostPatients.com or check out the show notes.
+Hang in there, ophthalmology gurus.
+We'll get through this experience together.
+Have a great week.
