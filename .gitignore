@@ -8,7 +8,6 @@ __pycache__/
 
 # Distribution / packaging
 .Python
-env/
 build/
 develop-eggs/
 dist/
@@ -43,6 +42,17 @@ coverage.xml
 
 # Jupyter Notebook
 .ipynb_checkpoints
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+
+# dotenv and local config
+.env
+.env.*
+.python-version
 
 # Transcription outputs
 transcripts/chunks/
